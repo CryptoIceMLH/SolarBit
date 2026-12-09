@@ -147,6 +147,17 @@ Note: As this is a live project, all data is subject to change at any time.
 
 
 
-If you wish to support our work you can visit us on
-<a href="https://geyser.fund/project/solarbit?hero=holdings" target="_blank">Geyser</a>
+## Mission & support
+
+The mission is to liberate Bitcoin infrastructure from corporate dependencies through energy
+independence, sovereign communications, and experimental technology.
+
+If you find TNA-OS useful and would like to support continued research and development, please
+consider supporting:
+
+**👉 [molonlabe.holdings/#funding](https://www.molonlabe.holdings/#funding)**
+
+Every sat helps. ⚡
+
+---
 
